@@ -1,0 +1,62 @@
+[
+  {
+    "month": "2025-01",
+    "raw_rows": 2124475,
+    "invalid_start": 0,
+    "outside_month": 207,
+    "duplicate_ids": 0,
+    "retained_trips": 2124268,
+    "days": 31,
+    "zero_count_days": 0
+  },
+  {
+    "month": "2025-02",
+    "raw_rows": 2031257,
+    "invalid_start": 0,
+    "outside_month": 273,
+    "duplicate_ids": 0,
+    "retained_trips": 2030984,
+    "days": 28,
+    "zero_count_days": 0
+  },
+  {
+    "month": "2025-03",
+    "raw_rows": 3168271,
+    "invalid_start": 0,
+    "outside_month": 410,
+    "duplicate_ids": 0,
+    "retained_trips": 3167861,
+    "days": 31,
+    "zero_count_days": 0
+  },
+  {
+    "month": "2025-04",
+    "raw_rows": 3724596,
+    "invalid_start": 0,
+    "outside_month": 101,
+    "duplicate_ids": 0,
+    "retained_trips": 3724495,
+    "days": 30,
+    "zero_count_days": 0
+  },
+  {
+    "month": "2025-05",
+    "raw_rows": 4325553,
+    "invalid_start": 0,
+    "outside_month": 542,
+    "duplicate_ids": 0,
+    "retained_trips": 4325011,
+    "days": 31,
+    "zero_count_days": 0
+  },
+  {
+    "month": "2025-06",
+    "raw_rows": 4759345,
+    "invalid_start": 0,
+    "outside_month": 886,
+    "duplicate_ids": 0,
+    "retained_trips": 4758459,
+    "days": 30,
+    "zero_count_days": 0
+  }
+]

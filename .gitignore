@@ -1,0 +1,17 @@
+# Large source archives and extracted individual trips
+cache/
+*.zip
+*.part
+data/2025*-citibike-tripdata*.csv
+
+# Local environments and notebook temporary files
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
