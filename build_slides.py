@@ -33,7 +33,7 @@ def paragraph(fig, x, y, text, width=65, size=17, color=NAVY):
 
 def main():
     """Input: executed notebook and daily CSV beside this script. Output: six-slide PDF."""
-    notebook=json.loads((BASE/'Anquetin_notebook.ipynb').read_text(encoding='utf-8'))
+    notebook=json.loads((BASE/'CitiBike_Projet.ipynb').read_text(encoding='utf-8'))
     images=[o['data']['image/png'] for c in notebook['cells'] for o in c.get('outputs',[])
             if 'image/png' in o.get('data',{})]
     if len(images)!=5:

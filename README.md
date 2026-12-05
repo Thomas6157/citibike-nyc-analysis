@@ -77,7 +77,6 @@ January detail cleaning is separate: remove duplicate ride IDs, missing timestam
 | `data/daily_trips_2025_H1.csv` | 181 daily totals |
 | `data/monthly_audit.json` | Source-row and exclusion counts by month |
 | `.gitignore` | Exclude raw archives, trip files and local environments |
-| `Anquetin_notebook.ipynb` | Executed notebook copy for DVLC submission |
 | `Anquetin_dashboard.html` | Dashboard copy for DVLC submission |
 | `Anquetin_slides.pdf` | Six slides for the five-minute presentation |
 | `PRESENTATION_GUIDE.md` | English script, live demo and Q&A preparation |
@@ -97,8 +96,8 @@ Recorded trips are not unique users or unmet demand. Results are descriptive, no
 
 - Team leader: **Thomas Anquetin**.
 - Team members: **Florent Seydoux, Casmir Rey, Roy Wehbe, Basile Chabrel**.
-- Submit `Anquetin_notebook.ipynb`, `Anquetin_slides.pdf` and `Anquetin_dashboard.html` on DVLC before the last lab session.
-- `CitiBike_Projet.ipynb` is the working notebook; `Anquetin_notebook.ipynb` is its identical submission copy. After further edits, run the working notebook and refresh the submission copies.
+- `CitiBike_Projet.ipynb` is the only project notebook. Submit it with `Anquetin_slides.pdf` and `Anquetin_dashboard.html` on DVLC before the last lab session.
+- The assignment requests a leader-surname notebook filename. Apply that filename only at hand-in if required; do not maintain a second working notebook.
 - `PRESENTATION_GUIDE.md` contains a five-minute English script, demonstration steps and questions for all members.
 - Confirm instructor approval of the dataset and ensure all five members attend and can demonstrate the project.
 - The supplied daily counts are derived from the same Citi Bike source, not a second external dataset for the optional bonus.

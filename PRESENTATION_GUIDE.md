@@ -4,7 +4,7 @@ Team: Thomas Anquetin (leader), Florent Seydoux, Casmir Rey, Roy Wehbe, Basile C
 
 ## Before the session
 
-Confirm that the instructor has approved the dataset. Submit `Anquetin_notebook.ipynb`, `Anquetin_slides.pdf` and `Anquetin_dashboard.html` on DVLC before the last lab session. Only the leader needs to submit. All five members must attend and be ready to give the demonstration and answer questions.
+Confirm that the instructor has approved the dataset. The only working notebook is `CitiBike_Projet.ipynb`. Submit it with `Anquetin_slides.pdf` and `Anquetin_dashboard.html` on DVLC before the last lab session. Apply the leader-surname notebook filename at hand-in if required by the instructor. Only the leader needs to submit. All five members must attend and be ready to give the demonstration and answer questions.
 
 Keep the raw January CSVs in `data/`, install `requirements.txt`, and run the complete notebook before the session. Open the saved HTML dashboard in a browser and the notebook in Jupyter. The HTML works offline. The PDF slides are the five-minute presentation; the notebook demonstration follows it.
 
