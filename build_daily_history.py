@@ -69,7 +69,11 @@ def count_month(path, month):
 
 
 def main():
-    """Download six months and save a compact daily CSV plus a monthly audit."""
+    """Download six months and save the complete daily history.
+
+    Input: none; uses the official January-June 2025 archive URLs.
+    Output: daily CSV and monthly audit JSON in data/; cached archives in cache/.
+    """
     base = Path(__file__).resolve().parent
     cache = base / 'cache'
     output = base / 'data'

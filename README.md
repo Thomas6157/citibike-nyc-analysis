@@ -43,7 +43,7 @@ python -m venv .venv
 
 On macOS/Linux, use `.venv/bin/python` instead of `.venv\Scripts\python`.
 
-Open `CitiBike_Projet.ipynb` from the repository root, select the virtual-environment kernel, and run all cells in order. Complete `TEAM` in the configuration cell. `main()` runs all four analyses, generates `CitiBike_Dashboard.html` and displays it. Open the HTML file directly if your notebook viewer blocks embedded frames.
+Open `CitiBike_Projet.ipynb` from the repository root, select the virtual-environment kernel, and run all cells in order. `main()` runs all four analyses, generates `CitiBike_Dashboard.html` and displays it. Open the HTML file directly if your notebook viewer blocks embedded frames.
 
 The January archive is large (approximately 400 MB); extraction, loading and analysis require additional disk space and RAM. Keep every January CSV part together. Do not upload these raw files to GitHub.
 
@@ -77,6 +77,17 @@ January detail cleaning is separate: remove duplicate ride IDs, missing timestam
 | `data/daily_trips_2025_H1.csv` | 181 daily totals |
 | `data/monthly_audit.json` | Source-row and exclusion counts by month |
 | `.gitignore` | Exclude raw archives, trip files and local environments |
+| `Anquetin_notebook.ipynb` | Executed notebook copy for DVLC submission |
+| `Anquetin_dashboard.html` | Dashboard copy for DVLC submission |
+| `Anquetin_slides.pdf` | Six slides for the five-minute presentation |
+| `PRESENTATION_GUIDE.md` | English script, live demo and Q&A preparation |
+| `build_slides.py` | Rebuild PDF slides from the executed notebook and daily CSV |
+
+Rebuild the slides after updating the executed submission notebook with `python build_slides.py`.
+
+Validated environment: Python 3.12.10, pandas 3.1.1, NumPy 2.5.5, scikit-learn 1.9.1,
+Matplotlib 3.11.2 and Plotly 7.1.0. The dependency ranges allow other versions;
+exact chart appearance and cluster labels can vary.
 
 ## Limitations
 
@@ -84,11 +95,13 @@ Recorded trips are not unique users or unmet demand. Results are descriptive, no
 
 ## Team and submission
 
-- Team leader: **to be completed**.
-- Other members: **to be completed**.
-- Update the notebook introduction and `TEAM` before submission, then regenerate the dashboard.
-- Rename the submitted notebook with the team leader's surname if required by the assignment. The current working filename is retained here.
-- Prepare the five-minute presentation and PDF slides separately.
+- Team leader: **Thomas Anquetin**.
+- Team members: **Florent Seydoux, Casmir Rey, Roy Wehbe, Basile Chabrel**.
+- Submit `Anquetin_notebook.ipynb`, `Anquetin_slides.pdf` and `Anquetin_dashboard.html` on DVLC before the last lab session.
+- `CitiBike_Projet.ipynb` is the working notebook; `Anquetin_notebook.ipynb` is its identical submission copy. After further edits, run the working notebook and refresh the submission copies.
+- `PRESENTATION_GUIDE.md` contains a five-minute English script, demonstration steps and questions for all members.
+- Confirm instructor approval of the dataset and ensure all five members attend and can demonstrate the project.
+- The supplied daily counts are derived from the same Citi Bike source, not a second external dataset for the optional bonus.
 
 ## Data usage
 
