@@ -13,6 +13,8 @@ import pandas as pd
 
 BASE = Path(__file__).resolve().parent
 NAVY, BLUE, GOLD, GRAY = '#123f51', '#176B87', '#E6A23C', '#526773'
+SPEAKERS = [('Thomas Anquetin', 35), ('Florent Seydoux', 40), ('Casmir Rey', 55),
+            ('Roy Wehbe', 65), ('Basile Chabrel', 55), ('Augustin Nilsson', 50)]
 
 
 def page(number, title, subtitle):
@@ -21,7 +23,8 @@ def page(number, title, subtitle):
     fig.text(.055,.94,'CITI BIKE / NEW YORK / JAN-JUN 2025',color=BLUE,size=12,weight='bold')
     fig.text(.055,.86,title,color=NAVY,size=30,weight='bold')
     fig.text(.055,.805,subtitle,color=GRAY,size=15)
-    fig.text(.055,.035,'ESILV | Programming for Data Science | Thomas Anquetin and team',color=GRAY,size=10)
+    speaker, seconds = SPEAKERS[number - 1]
+    fig.text(.055,.035,f'ESILV | Programming for Data Science | {speaker} | {seconds} s',color=GRAY,size=10)
     fig.text(.93,.035,f'{number:02d} / 06',color=GRAY,size=10)
     return fig
 
@@ -53,7 +56,7 @@ def main():
     f.text(.64,.65,'4 analyses',size=38,color=BLUE,weight='bold')
     paragraph(f,.64,.56,'Grouping / frequent patterns\nForecasting / spatial clustering',30,18)
     f.text(.64,.36,'1 offline dashboard',size=25,color=BLUE,weight='bold')
-    paragraph(f,.06,.22,'Thomas Anquetin (leader) | Florent Seydoux | Casmir Rey | Roy Wehbe | Basile Chabrel',100,15)
+    paragraph(f,.06,.22,'Thomas Anquetin (leader) | Florent Seydoux | Casmir Rey | Roy Wehbe | Basile Chabrel | Augustin Nilsson',110,15)
     f.text(.06,.11,'github.com/Thomas6157/citibike-nyc-analysis',size=14,color=BLUE)
     figures.append(f)
 
@@ -117,11 +120,14 @@ def main():
     with PdfPages(BASE/'Anquetin_slides.pdf') as pdf:
         pdf.infodict().update(Title='Citi Bike NYC - usage and forecasting',Author='Thomas Anquetin and team')
         for fig in figures: pdf.savefig(fig)
-    # Preview is temporary; the final deliverable is the six-page PDF.
-    preview=BASE.parents[1]/'work/slides_preview'
-    preview.mkdir(parents=True,exist_ok=True)
-    for i,fig in enumerate(figures,1):
-        fig.savefig(preview/f'slide_{i}.png',dpi=95)
+    # Optional review images stay beside the script, in an ignored directory.
+    import os
+    if os.environ.get('CITIBIKE_SLIDE_PREVIEWS') == '1':
+        preview=BASE/'.slide_previews'
+        preview.mkdir(exist_ok=True)
+        for i,fig in enumerate(figures,1):
+            fig.savefig(preview/f'slide_{i}.png',dpi=95)
+    for fig in figures:
         plt.close(fig)
     print('Saved Anquetin_slides.pdf (6 pages)')
 
