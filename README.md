@@ -124,4 +124,4 @@ The repository is the reviewed version. `sync_project.ps1` copies every tracked 
 
 Run the script from your authenticated PowerShell with the course folder passed as `-ProjectPath`. Add `-Push` to publish the committed changes after copying. If you edit the course notebook afterwards, bring those changes back into the repository before repeating this one-way synchronization.
 
-Presentation roles and durations are proposals for the oral, not claims about who historically authored each part. See `PRESENTATION_GUIDE.md`.
+See `PRESENTATION_GUIDE.md` for the English script and demonstration preparation.

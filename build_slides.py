@@ -13,8 +13,6 @@ import pandas as pd
 
 BASE = Path(__file__).resolve().parent
 NAVY, BLUE, GOLD, GRAY = '#123f51', '#176B87', '#E6A23C', '#526773'
-SPEAKERS = [('Thomas Anquetin', 35), ('Florent Seydoux', 40), ('Casmir Rey', 55),
-            ('Roy Wehbe', 65), ('Basile Chabrel', 55), ('Augustin Nilsson', 50)]
 
 
 def page(number, title, subtitle):
@@ -23,8 +21,7 @@ def page(number, title, subtitle):
     fig.text(.055,.94,'CITI BIKE / NEW YORK / JAN-JUN 2025',color=BLUE,size=12,weight='bold')
     fig.text(.055,.86,title,color=NAVY,size=30,weight='bold')
     fig.text(.055,.805,subtitle,color=GRAY,size=15)
-    speaker, seconds = SPEAKERS[number - 1]
-    fig.text(.055,.035,f'ESILV | Programming for Data Science | {speaker} | {seconds} s',color=GRAY,size=10)
+    fig.text(.055,.035,'ESILV | Programming for Data Science',color=GRAY,size=10)
     fig.text(.93,.035,f'{number:02d} / 06',color=GRAY,size=10)
     return fig
 
